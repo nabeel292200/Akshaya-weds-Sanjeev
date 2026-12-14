@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akshaya &amp; Sanjeev, 18 February 2027</title>
+<meta name="description" content="Wedding invitation of Dr. Akshaya Kamalashree and Er. Sivan Sanjeev, 18 February 2027, Thoothukudi.">
+<meta property="og:title" content="Akshaya &amp; Sanjeev are getting married">
+<meta property="og:description" content="18 February 2027, A.V.M. Kamalavel Mahal, Thoothukudi.">
+<meta name="theme-color" content="#0e1c3d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#14213d; --navy:#1f2a4a; --cream:#f6ecd6; --paper:#f6ecd9;
+  --gold:#c9a24a; --gold2:#e6c878; --olive:#8a6d2b; --rose:#c2456b; --ink:#2a2118;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--indigo);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.sealed{overflow:hidden;height:100vh}
+.script{font-family:'Pinyon Script',cursive;font-weight:400}
+svg{display:block}
+
+/* ---------- GATE (lotus pond) ---------- */
+.gate{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:#0c1836;transition:opacity .9s ease 1s,visibility 0s 1.9s}
+.gate.open{opacity:0;visibility:hidden;pointer-events:none}
+.stage{position:relative;width:min(100vw,calc(100vh*.5714));width:min(100vw,calc(100dvh*.5714));aspect-ratio:320/560;overflow:hidden;container-type:inline-size;background:#0e1c3d}
+.scene{position:absolute;inset:0;width:100%;height:100%;transform-origin:50% 54%;transition:transform 1.9s cubic-bezier(.65,0,.3,1),opacity 1.5s ease .4s}
+.gate.open .scene{transform:scale(7);opacity:0}
+.g-top,.g-sub,.g-hint{position:absolute;left:0;right:0;text-align:center;pointer-events:none;transition:opacity .5s}
+.gate.open .g-top,.gate.open .g-sub,.gate.open .g-hint{opacity:0}
+.g-top{top:6.4%;font-family:'Pinyon Script',cursive;font-size:38px;font-size:11.5cqw;color:var(--gold2);text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.g-sub{top:14.2%;font-size:12px;font-size:3.5cqw;letter-spacing:.2em;text-transform:uppercase;color:#fff7e6;text-shadow:0 1px 6px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.7);font-weight:500}
+.g-hint{bottom:4.2%;font-style:italic;font-size:20px;font-size:6cqw;color:var(--cream);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+#openBtn{cursor:pointer;outline:none}
+#openBtn .lbody{transform-box:fill-box;transform-origin:50% 100%;animation:sway 3.4s ease-in-out infinite}
+#openBtn:hover .lbody,#openBtn:focus-visible .lbody{animation-duration:1.4s}
+#openBtn .ring{transform-box:fill-box;transform-origin:center;animation:ripple 3.2s ease-out infinite}
+#openBtn .ring.b{animation-delay:1.6s}
+@keyframes sway{50%{transform:scale(1.045) rotate(.6deg)}}
+@keyframes ripple{0%{transform:scale(.7);opacity:.7}100%{transform:scale(1.9);opacity:0}}
+.skip{position:fixed;top:10px;right:12px;z-index:60;color:var(--cream);font-size:14px;opacity:.7;text-decoration:underline;background:none;border:0;cursor:pointer;font-family:inherit}
+body:not(.sealed) .skip{display:none}
+
+
+
+/* ---------- MAIN COLUMN ---------- */
+main{max-width:480px;margin:0 auto;position:relative;background:var(--paper);
+  background-image:radial-gradient(rgba(201,162,74,.10) 1px,transparent 1.5px);background-size:22px 22px}
+
+/* page 2: hero */
+.hero{position:relative;text-align:center;padding:46px 0 78px;overflow:hidden;
+  background:linear-gradient(180deg,#f8eddb 0%,#f6dcc4 26%,#f2bfa3 40%,#f0b394 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:80px;background:var(--paper)}
+.hero>*{position:relative;z-index:1}
+.hero>.down{position:absolute}
+.welcome{font-size:19px;font-style:italic;color:#3b3226;padding:0 20px}
+.names{font-size:clamp(40px,12.2vw,58px);color:var(--olive);line-height:1.15;margin-top:8px;padding:0 10px}
+.flourish{width:200px;margin:8px auto 10px}
+.city{font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.hero-art{width:100%;height:auto;margin-top:2px}
+.down{position:absolute;left:0;right:0;bottom:14px;color:#5a4a36;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:2px}
+.down .script{font-size:26px}
+.down svg{width:18px;height:18px;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
+
+/* page 3: scratch dates */
+.dates{padding:42px 26px 26px;text-align:center}
+.scratchhint{font-style:italic;font-size:18px;color:var(--olive);margin-bottom:30px}
+.elabel{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:#5a4a36;margin-bottom:14px}
+.scratch{position:relative;height:96px;border-radius:20px;border:2px solid #fffaf0;
+  background:linear-gradient(160deg,#f7eedb,#e9dcc2);box-shadow:0 6px 20px rgba(120,90,40,.22),inset 0 0 0 1px rgba(201,162,74,.35);
+  display:flex;align-items:center;justify-content:center;overflow:hidden}
+.sdate{font-size:30px;font-weight:500;color:var(--navy);letter-spacing:.01em}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .8s ease}
+.scratch.done canvas{opacity:0;pointer-events:none}
+.eday{font-size:21px;margin-top:20px;color:#2e2a24}
+.evenue{font-size:19px;margin-top:6px;color:#7a6c58}
+.addcal{display:inline-block;margin-top:16px;font-style:italic;font-size:16px;color:var(--olive);text-decoration:none;border-bottom:1px solid var(--gold)}
+.ediv{height:1px;background:linear-gradient(90deg,transparent,rgba(201,162,74,.55),transparent);margin:34px 0}
+
+/* page 4: invitation arch */
+.arch-wrap{padding:30px 18px 10px}
+.arch{position:relative;border-radius:200px 200px 18px 18px;padding:60px 26px 40px;text-align:center;
+  background:linear-gradient(180deg,#f9f1de,#f4e8cf);border:1.5px solid var(--gold);box-shadow:inset 0 0 0 7px #f6ecd9,inset 0 0 0 8px rgba(201,162,74,.6)}
+.finial{width:46px;margin:-34px auto 4px;color:var(--gold)}
+.uyir{font-size:22px;color:var(--olive);line-height:1}
+.garland{width:200px;margin:8px auto 14px}
+.mono{width:98px;margin:0 auto 18px}
+.blessed{font-size:19px;font-style:italic;color:#4a3d2d;line-height:1.5}
+.pname{font-family:'Pinyon Script',cursive;font-size:clamp(36px,10.4vw,46px);color:var(--olive);line-height:1.2;margin:14px 0 4px}
+.deg{font-size:15px;letter-spacing:.06em;color:#5a4a36}
+.tiny{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#7a6c58;margin-top:14px}
+.parents{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);line-height:1.7;margin-top:4px}
+.with{font-family:'Pinyon Script';font-size:32px;color:var(--olive);margin:10px 0 2px}
+.elders{margin-top:22px;font-size:17px;font-style:italic;color:#5a4a36;line-height:1.5}
+.when-big{font-size:22px;font-weight:600;color:var(--navy);margin-top:22px}
+.when-sm{font-size:19px;color:#4a3d2d;margin-top:3px}
+.venue-line{font-size:18px;color:#5a4a36;margin-top:6px}
+
+/* page 5: timeline + countdown */
+.tl{padding:34px 0 10px}
+.tl-row{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:26px 0}
+.tl-row::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(201,162,74,.7)}
+.tl-row::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;background:var(--paper);border:1px solid var(--gold);transform:translate(-50%,-50%) rotate(45deg)}
+.tl-cell{padding:0 16px}
+.tl-art svg{width:100%;height:auto;max-width:170px;margin:0 auto}
+.tl-text.right{text-align:right}
+.dow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#6b5d48}
+.tm{font-size:20px;font-style:italic;margin:8px 0 6px;color:#3b3226}
+.tm .red{color:#b3262f}
+.evn{font-size:26px;font-weight:600;color:var(--navy);line-height:1.1}
+.evv{font-size:14px;font-style:italic;color:#7a6c58;margin-top:8px;letter-spacing:.02em}
+.tl-text .addcal{margin-top:12px;font-size:15px}
+.begins{text-align:center;padding:34px 16px 46px}
+.begins .script{font-size:38px;color:var(--olive)}
+.begins .flourish{margin:10px auto 22px}
+.cd2{display:flex;justify-content:center;align-items:flex-start;gap:8px}
+.cd2 .u{text-align:center;min-width:64px}
+.cd2 b{display:block;font-size:44px;font-weight:500;color:#8a6d2b;line-height:1;font-variant-numeric:tabular-nums}
+.cd2 span{display:block;font-size:13px;color:#6b5d48;margin-top:8px}
+.cd2 i{font-style:normal;font-size:34px;color:#8a6d2b;line-height:1.1}
+.until{font-style:italic;font-size:16px;color:#6b5d48;margin-top:26px}
+
+/* venue */
+.more{padding:36px 26px 46px;text-align:center}
+.eyebrow{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--rose);margin-bottom:10px}
+.vname{font-size:28px;font-weight:600;color:var(--navy)}
+.more p{font-size:19px}
+.orn{width:150px;margin:14px auto 18px;color:var(--gold)}
+.count{display:flex;justify-content:center;gap:10px;margin:18px 0 6px}
+.count div{width:70px;padding:12px 0;background:var(--indigo);color:var(--gold2);border-radius:40px 40px 8px 8px}
+.count b{display:block;font-size:28px;font-weight:600;line-height:1}
+.count span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream)}
+.btn{display:inline-block;margin-top:18px;padding:12px 26px;border-radius:40px;border:1px solid var(--indigo);background:var(--indigo);color:var(--gold2);
+  font:500 15px 'Cormorant Garamond',serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--gold);color:var(--indigo);border-color:var(--gold)}
+.blessing{margin-top:30px;font-style:italic;font-size:19px;color:#4a3d2d}
+footer{background:var(--indigo);color:var(--cream);text-align:center;padding:44px 24px 56px}
+footer .script{font-size:50px;color:var(--gold2)}
+footer p{font-size:17px;opacity:.9;margin-top:8px}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.scene,.reveal,.gate,.scratch canvas{transition-duration:.01s!important}.down svg,#openBtn .lbody,#openBtn .ring{animation:none}}
+</style>
+</head>
+<body class="sealed">
+
+<!-- shared SVG defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="lotus" viewBox="-50 -50 100 100">
+      <g fill="currentColor">
+        <g opacity=".55"><ellipse rx="9" ry="30" transform="rotate(-72) translate(0,-20)"/><ellipse rx="9" ry="30" transform="rotate(72) translate(0,-20)"/></g>
+        <g opacity=".8"><ellipse rx="10" ry="32" transform="rotate(-38) translate(0,-18)"/><ellipse rx="10" ry="32" transform="rotate(38) translate(0,-18)"/></g>
+        <ellipse rx="11" ry="34" transform="translate(0,-14)"/>
+        <circle r="6" cy="6" fill="#f3d27a"/>
+      </g>
+    </symbol>
+    <symbol id="orn" viewBox="0 0 150 20">
+      <g fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M2 10h56M92 10h56"/><path d="M75 2l8 8-8 8-8-8z" fill="currentColor"/>
+        <circle cx="62" cy="10" r="2.2" fill="currentColor"/><circle cx="88" cy="10" r="2.2" fill="currentColor"/>
+      </g>
+    </symbol>
+    
+        <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1633"/><stop offset="1" stop-color="#16294f"/></linearGradient>
+        <linearGradient id="gardeng" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14264d" stop-opacity="0"/><stop offset="1" stop-color="#1f4a2a" stop-opacity=".9"/></linearGradient>
+        <linearGradient id="waterg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e5a62"/><stop offset=".55" stop-color="#143c5c"/><stop offset=".92" stop-color="#0e1f45"/></linearGradient>
+        <radialGradient id="padg" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#6fae56"/><stop offset="1" stop-color="#2b6636"/></radialGradient>
+        <linearGradient id="pinkg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee7f9c"/><stop offset=".55" stop-color="#f8bccb"/><stop offset="1" stop-color="#fff4ee"/></linearGradient>
+        <radialGradient id="budg" cx=".5" cy=".72" r=".75"><stop offset="0" stop-color="#fffbea"/><stop offset=".5" stop-color="#fde6d4"/><stop offset="1" stop-color="#ee8aa5"/></radialGradient>
+        <radialGradient id="budglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2c4" stop-opacity=".55"/><stop offset="1" stop-color="#fff2c4" stop-opacity="0"/></radialGradient>
+        <pattern id="wave" width="26" height="9" patternUnits="userSpaceOnUse"><path d="M0 4.5Q6.5 0 13 4.5T26 4.5" stroke="#8dbdb0" stroke-width=".5" fill="none" opacity=".4"/></pattern>
+
+        <g id="pad">
+          <ellipse rx="37" ry="22" fill="none" stroke="#bfe0d6" stroke-width=".6" opacity=".22"/>
+          <ellipse rx="32" ry="19" fill="url(#padg)" stroke="#d6b85c" stroke-width="1.1"/>
+          <ellipse rx="27" ry="15.6" fill="none" stroke="#d6b85c" stroke-width=".5" opacity=".5"/>
+          <path d="M0 0L29 0M0 0L-29 0M0 0L25 8.5M0 0L-25 8.5M0 0L25 -8.5M0 0L-25 -8.5M0 0L14.5 14.7M0 0L-14.5 14.7M0 0L14.5 -14.7M0 0L-14.5 -14.7M0 0L0 17M0 0L0 -17" stroke="#d6b85c" stroke-width=".55" opacity=".65"/>
+          <circle r="3.2" fill="#e6c878"/><circle r="1.4" fill="#b08a2e"/>
+        </g>
+        <g id="bud">
+          <line x1="0" y1="0" x2="0" y2="40" stroke="#5a9a4a" stroke-width="2"/>
+          <ellipse cy="-16" rx="14" ry="20" fill="url(#budglow)"/>
+          <path d="M0 0C-12 -3 -14 -22 -1 -38C-4 -24 -3 -10 0 0Z" fill="#ee8aa5"/>
+          <path d="M0 0C12 -3 14 -22 1 -38C4 -24 3 -10 0 0Z" fill="#ee8aa5"/>
+          <path d="M0 0C-10 -6 -10 -26 0 -40C10 -26 10 -6 0 0Z" fill="url(#budg)" stroke="#d9b85a" stroke-width=".8"/>
+          <path d="M0 -2C-4 -12 -4 -26 0 -37" stroke="#d9b85a" stroke-width=".5" fill="none" opacity=".8"/>
+        </g>
+        <g id="tree">
+          <rect x="-2.5" y="-24" width="5" height="24" fill="#5a3b1e"/>
+          <circle cx="0" cy="-38" r="17" fill="#2f6a35"/>
+          <circle cx="-12" cy="-30" r="12" fill="#3a7b3c"/><circle cx="12" cy="-30" r="12" fill="#3a7b3c"/>
+          <circle cx="-5" cy="-44" r="10" fill="#4a8d43"/><circle cx="7" cy="-41" r="9" fill="#4a8d43"/>
+          <g fill="#f08a1c"><circle cx="-9" cy="-40" r="2.3"/><circle cx="4" cy="-48" r="2.3"/><circle cx="12" cy="-34" r="2.3"/><circle cx="-14" cy="-28" r="2.3"/><circle cx="0" cy="-33" r="2.3"/><circle cx="8" cy="-24" r="2.3"/><circle cx="-4" cy="-24" r="2.3"/></g>
+        </g>
+        <g id="palm">
+          <path d="M0 0Q-3 -28 0 -52" stroke="#6b4a26" stroke-width="4" fill="none"/>
+          <g transform="translate(0,-52)">
+            <ellipse rx="5" ry="26" fill="#2f7a3a" transform="rotate(-80) translate(0,-20)"/>
+            <ellipse rx="5" ry="26" fill="#2f7a3a" transform="rotate(80) translate(0,-20)"/>
+            <ellipse rx="5" ry="26" fill="#3f8f45" transform="rotate(-50) translate(0,-20)"/>
+            <ellipse rx="5" ry="26" fill="#3f8f45" transform="rotate(50) translate(0,-20)"/>
+            <ellipse rx="5" ry="26" fill="#58a553" transform="rotate(-20) translate(0,-20)"/>
+            <ellipse rx="5" ry="26" fill="#58a553" transform="rotate(20) translate(0,-20)"/>
+          </g>
+        </g>
+        <g id="cow">
+          <path d="M-26 -22Q-34 -26 -33 -14" stroke="#fbf3e6" stroke-width="2" fill="none"/>
+          <g fill="#fbf3e6"><rect x="-22" y="-16" width="5" height="16"/><rect x="-13" y="-16" width="5" height="16"/><rect x="9" y="-16" width="5" height="16"/><rect x="17" y="-16" width="5" height="16"/></g>
+          <g fill="#5a3b1e"><rect x="-22" y="-3" width="5" height="3"/><rect x="-13" y="-3" width="5" height="3"/><rect x="9" y="-3" width="5" height="3"/><rect x="17" y="-3" width="5" height="3"/></g>
+          <rect x="-27" y="-36" width="52" height="24" rx="11" fill="#fbf3e6"/>
+          <ellipse cx="14" cy="-37" rx="8" ry="5" fill="#fbf3e6"/>
+          <path d="M20 -40L33 -40L36 -24L22 -22Z" fill="#fbf3e6"/>
+          <ellipse cx="34" cy="-27" rx="8.5" ry="6.5" fill="#fbf3e6"/>
+          <ellipse cx="40" cy="-25" rx="4" ry="3" fill="#e9a3a8"/>
+          <path d="M30 -33Q24 -37 26 -30Z" fill="#e8734a"/>
+          <path d="M32 -32L30 -38M36 -32L38 -38" stroke="#d8c9a8" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="36" cy="-29" r="1" fill="#2a2118"/>
+          <g fill="#e8734a"><ellipse cx="-14" cy="-28" rx="6" ry="4"/><ellipse cx="2" cy="-22" rx="5" ry="3.5"/><ellipse cx="-4" cy="-33" rx="4" ry="2.5"/></g>
+          <path d="M22 -30Q27 -22 33 -22" stroke="#c4412a" stroke-width="2.4" fill="none" stroke-dasharray="1.6 1.6"/>
+        </g>
+        <g id="heron">
+          <path d="M-3 -36L-3 -4M4 -36L8 -3" stroke="#b98a3e" stroke-width="1.5" fill="none"/>
+          <path d="M-8 -1H1M5 -2H13" stroke="#b98a3e" stroke-width="1.3"/>
+          <path d="M-10 -52Q-32 -56 -42 -76Q-26 -64 -6 -58Z" fill="#fdfaf2" stroke="#d9d0bb" stroke-width=".5"/>
+          <ellipse cx="-2" cy="-50" rx="18" ry="10.5" fill="#fdfaf2" transform="rotate(-10 -2 -50)"/>
+          <path d="M-16 -53Q-4 -42 12 -52M-14 -50Q-4 -40 8 -47M-10 -56Q0 -49 10 -56" stroke="#d3cab4" stroke-width=".8" fill="none"/>
+          <path d="M9 -54C25 -60 4 -76 12 -88" stroke="#fdfaf2" stroke-width="5.6" stroke-linecap="round" fill="none"/>
+          <path d="M11 -58C20 -64 6 -76 13 -86" stroke="#e4dcc6" stroke-width=".8" fill="none"/>
+          <circle cx="14" cy="-91" r="4.2" fill="#fdfaf2"/>
+          <path d="M12 -95Q4 -101 -3 -98" stroke="#fdfaf2" stroke-width="1.2" fill="none"/>
+          <path d="M17 -91L38 -87" stroke="#e8a23a" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="15.8" cy="-92" r=".9" fill="#2a2118"/>
+        </g>
+        <g id="fish">
+          <path d="M-12 0C-6 -6 6 -6 13 0C6 6 -6 6 -12 0Z" fill="#d9a441" stroke="#8a5a1a" stroke-width=".4"/>
+          <path d="M-11 0L-19 -6L-17 0L-19 6Z" fill="#c4872a"/><path d="M-3 -4Q1 -10 6 -4Z" fill="#c4872a"/>
+          <path d="M-4 -2Q-2 0 -4 2M0 -3Q2 0 0 3M4 -2Q6 0 4 2" stroke="#8a5a1a" stroke-width=".5" fill="none"/>
+          <circle cx="9" cy="-1" r=".9" fill="#2a2118"/>
+        </g>
+        <g id="lotusbud">
+          <ellipse cy="-62" rx="46" ry="66" fill="url(#budglow)"/>
+          <path d="M0 0C-44 -10 -50 -74 -4 -124C-15 -82 -10 -36 0 0Z" fill="#ee8aa5" stroke="#d9b85a" stroke-width=".8"/>
+          <path d="M0 0C44 -10 50 -74 4 -124C15 -82 10 -36 0 0Z" fill="#ee8aa5" stroke="#d9b85a" stroke-width=".8"/>
+          <path d="M0 0C-30 -12 -34 -78 0 -128C34 -78 30 -12 0 0Z" fill="url(#budg)" stroke="#d9b85a" stroke-width="1.2"/>
+          <path d="M0 -4C-15 -30 -15 -84 0 -120M0 -4C15 -30 15 -84 0 -120" stroke="#d9b85a" stroke-width=".8" fill="none" opacity=".85"/>
+          <path d="M-9 -8C-22 -40 -20 -82 -2 -122M9 -8C22 -40 20 -82 2 -122" stroke="#e48aa2" stroke-width=".6" fill="none" opacity=".7"/>
+        </g>
+        <g id="topiary">
+          <rect x="-1.8" y="-22" width="3.6" height="22" fill="#5a3b1e"/>
+          <circle cy="-36" r="17" fill="#2c6a36"/>
+          <g fill="#3d8441"><circle cx="-7" cy="-40" r="6"/><circle cx="6" cy="-44" r="6"/><circle cx="8" cy="-30" r="6"/><circle cx="-8" cy="-28" r="5.5"/></g>
+          <g fill="#f08a1c"><circle cx="-10" cy="-36" r="2"/><circle cx="2" cy="-47" r="2"/><circle cx="11" cy="-36" r="2"/><circle cx="-3" cy="-30" r="2"/><circle cx="5" cy="-26" r="2"/><circle cx="-1" cy="-40" r="1.6" fill="#f6d24a"/><circle cx="9" cy="-43" r="1.6" fill="#f6d24a"/></g>
+        </g>
+        <g id="banana">
+          <path d="M0 0Q-2 -16 0 -30" stroke="#6b8a3a" stroke-width="4" fill="none"/>
+          <g transform="translate(0 -30)">
+            <g fill="#3f8a44" stroke="#245a2e" stroke-width=".6">
+              <ellipse rx="8" ry="30" transform="rotate(-72) translate(0,-24)"/><ellipse rx="8" ry="30" transform="rotate(72) translate(0,-24)"/>
+              <ellipse rx="8" ry="30" transform="rotate(-38) translate(0,-27)" fill="#5fae52"/><ellipse rx="8" ry="30" transform="rotate(38) translate(0,-27)" fill="#5fae52"/>
+              <ellipse rx="7" ry="28" transform="translate(0,-26)" fill="#74c05e"/>
+            </g>
+            <g stroke="#2d6a35" stroke-width=".7" fill="none"><path d="M0 0V-52"/><path d="M0 0L-38 -46" transform="rotate(0)"/><path d="M0 0L38 -46"/></g>
+          </g>
+        </g>
+        <g id="biglotus">
+          <path d="M0 0C-46 -8 -56 -58 -34 -88C-16 -58 -6 -24 0 0Z" fill="#f4a9bb"/>
+          <path d="M0 0C46 -8 56 -58 34 -88C16 -58 6 -24 0 0Z" fill="#f4a9bb"/>
+          <path d="M0 0C-32 -6 -40 -64 -14 -106C-4 -64 -2 -26 0 0Z" fill="#f6b9c8"/>
+          <path d="M0 0C32 -6 40 -64 14 -106C4 -64 2 -26 0 0Z" fill="#f6b9c8"/>
+          <path d="M0 0C-27 -10 -29 -62 0 -116C29 -62 27 -10 0 0Z" fill="url(#pinkg)" stroke="#e48aa2" stroke-width=".8"/>
+          <path d="M0 -4V-96M-7 -8Q-12 -50 -2 -92M7 -8Q12 -50 2 -92" stroke="#e48aa2" stroke-width=".6" fill="none" opacity=".6"/>
+        </g>
+      
+    <g id="peacock">
+      <g transform="translate(-6 4)">
+        <ellipse rx="3" ry="15" fill="#2f8a5a" transform="rotate(-50) translate(0,12)"/>
+        <ellipse rx="3" ry="15" fill="#2f8a5a" transform="rotate(-25) translate(0,13)"/>
+        <ellipse rx="3" ry="15" fill="#3a9c6a" transform="rotate(0) translate(0,13)"/>
+        <ellipse rx="3" ry="15" fill="#2f8a5a" transform="rotate(25) translate(0,13)"/>
+        <g fill="#e6c878"><circle cx="-14" cy="17" r="1.6"/><circle cx="-7" cy="25" r="1.6"/><circle cx="0" cy="27" r="1.6"/><circle cx="7" cy="25" r="1.6"/></g>
+      </g>
+      <ellipse cx="2" cy="2" rx="8" ry="5" fill="#1f5fa8"/>
+      <path d="M8 0Q14 -6 12 -14" stroke="#1f5fa8" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+      <circle cx="12.5" cy="-16" r="2.6" fill="#1f5fa8"/>
+      <path d="M12 -19L11 -23M13.5 -19L14 -23" stroke="#1f5fa8" stroke-width=".8"/><path d="M15 -16L18 -15.5" stroke="#e6c878" stroke-width="1.2"/>
+    </g>
+    <g id="flhalf">
+      <path d="M4 12H80" stroke="#6f9a4a" stroke-width="1"/>
+      <g fill="#7fae52"><ellipse cx="18" cy="8" rx="7" ry="2.6" transform="rotate(-25 18 8)"/><ellipse cx="18" cy="16" rx="7" ry="2.6" transform="rotate(25 18 16)"/>
+        <ellipse cx="38" cy="8" rx="7" ry="2.6" transform="rotate(-25 38 8)"/><ellipse cx="38" cy="16" rx="7" ry="2.6" transform="rotate(25 38 16)"/>
+        <ellipse cx="58" cy="8" rx="7" ry="2.6" transform="rotate(-25 58 8)"/><ellipse cx="58" cy="16" rx="7" ry="2.6" transform="rotate(25 58 16)"/></g>
+      <g fill="#e87b9a"><circle cx="28" cy="12" r="3"/><circle cx="48" cy="12" r="3"/><circle cx="68" cy="12" r="3"/></g>
+      <g fill="#fff4ee"><circle cx="28" cy="12" r="1"/><circle cx="48" cy="12" r="1"/><circle cx="68" cy="12" r="1"/></g>
+    </g>
+  </defs>
+</svg>
+
+<button class="skip" id="skip" type="button">Skip opening</button>
+
+<!-- Lotus pond opening -->
+<div class="gate" id="gate">
+  <div class="stage" id="stage">
+    <svg class="scene" id="scene" viewBox="0 0 320 560" aria-hidden="false" role="img" aria-label="A Pichwai lotus pond with cows, herons and a large pink lotus">
+      
+
+      <!-- sky -->
+      <rect width="320" height="560" fill="url(#skyg)"/>
+      <g fill="#e6c878">
+        <circle cx="28" cy="20" r="1.2"/><circle cx="70" cy="34" r=".9"/><circle cx="118" cy="14" r="1.1"/><circle cx="160" cy="30" r=".8"/>
+        <circle cx="206" cy="16" r="1.2"/><circle cx="250" cy="36" r="1"/><circle cx="296" cy="22" r="1.2"/><circle cx="92" cy="58" r=".8"/><circle cx="230" cy="60" r=".8"/>
+      </g>
+      <!-- garden -->
+      <rect y="86" width="320" height="94" fill="#12351f"/>
+      <g fill="#14402a"><circle cx="20" cy="110" r="22"/><circle cx="62" cy="104" r="20"/><circle cx="104" cy="112" r="20"/><circle cx="150" cy="106" r="22"/><circle cx="196" cy="112" r="20"/><circle cx="240" cy="104" r="22"/><circle cx="284" cy="110" r="22"/></g>
+      <use href="#banana" transform="translate(100 180) scale(.75)"/>
+      <use href="#banana" transform="translate(160 180) scale(.9)"/>
+      <use href="#banana" transform="translate(220 180) scale(.75)"/>
+      <use href="#topiary" transform="translate(64 180) scale(1.4)"/>
+      <use href="#topiary" transform="translate(130 180) scale(1.25)"/>
+      <use href="#topiary" transform="translate(190 180) scale(1.25)"/>
+      <use href="#topiary" transform="translate(256 180) scale(1.4)"/>
+      <use href="#tree" transform="translate(16 182) scale(1.85)"/>
+      <use href="#tree" transform="translate(304 182) scale(1.85)"/>
+      <use href="#peacock" transform="translate(28 92) scale(1.1)"/>
+      <use href="#peacock" transform="translate(292 92) scale(-1.1 1.1)"/>
+      <!-- flowering bank -->
+      <rect y="172" width="320" height="16" fill="#3a6a2b"/>
+      <rect y="172" width="320" height="2.4" fill="#79a64a"/>
+      <g id="bank"></g>
+      <use href="#cow" transform="translate(30 188) scale(1.45)"/>
+      <use href="#cow" transform="translate(290 188) scale(-1.45 1.45)"/>
+      <rect y="187" width="320" height="2" fill="#e6c878" opacity=".75"/>
+
+      <!-- water -->
+      <rect y="189" width="320" height="371" fill="url(#waterg)"/>
+      <rect y="189" width="320" height="371" fill="url(#wave)"/>
+
+      <g id="pads"></g>
+      <g id="buds"></g>
+
+      <use href="#heron" transform="translate(38 362) scale(.92)"/>
+      <use href="#heron" transform="translate(284 358) scale(-.92 .92)"/>
+      <ellipse cx="38" cy="364" rx="16" ry="3.5" fill="none" stroke="#bfe0d6" stroke-width=".6" opacity=".4"/>
+      <ellipse cx="284" cy="360" rx="16" ry="3.5" fill="none" stroke="#bfe0d6" stroke-width=".6" opacity=".4"/>
+      <use href="#fish" transform="translate(26 392)"/>
+      <use href="#fish" transform="translate(84 410)"/>
+      <use href="#fish" transform="translate(246 410) scale(-1 1)"/>
+      <use href="#fish" transform="translate(300 392) scale(-1 1)"/>
+
+      <!-- the big lotus (tap target) -->
+      <g id="openBtn" role="button" tabindex="0" aria-label="Open the invitation">
+        <ellipse class="ring" cx="160" cy="352" rx="46" ry="11" fill="none" stroke="#e8f3ee" stroke-width="1" opacity=".7"/>
+        <ellipse class="ring b" cx="160" cy="352" rx="46" ry="11" fill="none" stroke="#e8f3ee" stroke-width="1" opacity=".7"/>
+        <line x1="160" y1="346" x2="160" y2="448" stroke="#5a9a4a" stroke-width="5"/>
+        <g class="lbody"><use href="#lotusbud" transform="translate(160 350)"/></g>
+        <circle cx="160" cy="300" r="76" fill="transparent"/>
+      </g>
+    </svg>
+    <p class="g-top">You're invited</p>
+    <p class="g-sub">To a wedding in Thoothukudi</p>
+    <p class="g-hint">Tap the lotus to open</p>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <!-- PAGE 2 : welcome -->
+  <header class="hero" id="hero">
+    <p class="welcome">Welcome to the wedding of</p>
+    <h1 class="names script">Akshaya &amp; Sanjeev</h1>
+    <svg class="flourish" viewBox="0 0 200 24" aria-hidden="true">
+      <use href="#flhalf"/>
+      <g transform="translate(200 0) scale(-1 1)"><use href="#flhalf"/></g>
+      <use href="#lotus" x="86" y="1" width="28" height="22" style="color:#e87b9a"/>
+    </svg>
+    <p class="city">Thoothukudi</p>
+
+    <svg class="hero-art" viewBox="0 0 320 340" aria-label="Cows by a lotus pond, with the couple on the ghat steps" role="img">
+      <defs>
+        <linearGradient id="hwater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d6b5a"/><stop offset="1" stop-color="#1b4a52"/></linearGradient>
+        <linearGradient id="hfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6ecd9" stop-opacity="0"/><stop offset="1" stop-color="#f6ecd9" stop-opacity="1"/></linearGradient>
+      </defs>
+      <!-- garden -->
+      <use href="#tree" transform="translate(18 102) scale(1.55)"/>
+      <use href="#tree" transform="translate(54 102) scale(1.3)"/>
+      <use href="#palm" transform="translate(96 102) scale(1.2)"/>
+      <use href="#tree" transform="translate(136 102) scale(1.1)"/>
+      <use href="#tree" transform="translate(184 102) scale(1.1)"/>
+      <use href="#palm" transform="translate(224 102) scale(1.2)"/>
+      <use href="#tree" transform="translate(266 102) scale(1.3)"/>
+      <use href="#tree" transform="translate(302 102) scale(1.55)"/>
+      <use href="#peacock" transform="translate(36 50) scale(.95)"/>
+      <use href="#peacock" transform="translate(284 50) scale(-.95 .95)"/>
+      <rect y="98" width="320" height="14" fill="#4f7a34"/>
+      <rect y="98" width="320" height="2.4" fill="#86b150"/>
+      <use href="#cow" transform="translate(62 110) scale(.8)"/>
+      <use href="#cow" transform="translate(142 110) scale(-.8 .8)"/>
+      <use href="#cow" transform="translate(200 110) scale(.8)"/>
+      <use href="#cow" transform="translate(282 110) scale(-.8 .8)"/>
+      <!-- water -->
+      <rect y="112" width="320" height="228" fill="url(#hwater)"/>
+      <rect y="112" width="320" height="228" fill="url(#wave)"/>
+      <g id="hpads"></g>
+      <g id="hlotus"></g>
+      <use href="#heron" transform="translate(60 262) scale(.6)"/>
+      <use href="#heron" transform="translate(262 252) scale(-.6 .6)"/>
+      <use href="#fish" transform="translate(40 282) scale(.65)"/>
+      <use href="#fish" transform="translate(280 286) scale(-.65 .65)"/>
+      <!-- ghat steps -->
+      <g fill="#efe3cb" stroke="#d3c19c" stroke-width=".8">
+        <rect x="84" y="292" width="152" height="12"/>
+        <rect x="68" y="304" width="184" height="12"/>
+        <rect x="50" y="316" width="220" height="12"/>
+        <rect x="30" y="328" width="260" height="14"/>
+      </g>
+      <rect x="84" y="292" width="152" height="2.4" fill="#fffaf0"/>
+      <!-- the couple -->
+      <g>
+        <!-- bride -->
+        <path d="M128 292Q123 262 134 244L158 244Q169 262 164 292Z" fill="#e8738f"/>
+        <path d="M127 287Q146 292 165 287" stroke="#e6c878" stroke-width="2.2" fill="none"/>
+        <path d="M134 262Q146 266 158 262" stroke="#e6c878" stroke-width="1" fill="none"/>
+        <path d="M134 246Q129 222 135 207L157 207Q163 222 158 246Z" fill="#2f6b45"/>
+        <path d="M135 207Q124 236 126 266L135 266Q139 238 141 209Z" fill="#2f6b45"/>
+        <path d="M126 266L135 266" stroke="#e6c878" stroke-width="1.6"/>
+        <circle cx="146" cy="198" r="9.5" fill="#2f6b45"/>
+        <path d="M146 207Q143 230 147 252" stroke="#1a1210" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M137 198Q146 190 155 198" stroke="#e6c878" stroke-width="1.2" fill="none"/>
+        <path d="M158 228L170 254" stroke="#c98f6a" stroke-width="4" stroke-linecap="round"/>
+        <!-- groom -->
+        <rect x="172" y="262" width="22" height="30" fill="#f2e9d6"/>
+        <rect x="172" y="289" width="9" height="3" fill="#3b2a1e"/><rect x="185" y="289" width="9" height="3" fill="#3b2a1e"/>
+        <path d="M170 214Q170 206 183 206Q196 206 196 214L198 268L167 268Z" fill="#f6efe0" stroke="#d9c8a5" stroke-width=".8"/>
+        <path d="M172 208L181 210L177 264L169 264Z" fill="#e56a86"/>
+        <path d="M194 210L187 212L191 246L198 246Z" fill="#e56a86"/>
+        <circle cx="183" cy="197" r="8" fill="#c98f6a"/>
+        <ellipse cx="183" cy="190" rx="11.5" ry="8" fill="#f4e1b0"/>
+        <path d="M172 192Q183 196 194 192" stroke="#e56a86" stroke-width="2" fill="none"/>
+        <path d="M183 182L186 176" stroke="#e6c878" stroke-width="1.4"/>
+        <path d="M172 228Q167 244 167 254" stroke="#c98f6a" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <circle cx="169" cy="255" r="3.4" fill="#c98f6a"/>
+      </g>
+      <!-- corner blossoms + fade -->
+      <ellipse cx="6" cy="338" rx="64" ry="30" fill="#5f8a45"/><ellipse cx="316" cy="338" rx="64" ry="30" fill="#5f8a45"/>
+      <g fill="#fffaf0"><circle cx="12" cy="318" r="3"/><circle cx="28" cy="326" r="3"/><circle cx="8" cy="332" r="3"/><circle cx="40" cy="334" r="2.6"/><circle cx="308" cy="318" r="3"/><circle cx="292" cy="326" r="3"/><circle cx="312" cy="332" r="3"/><circle cx="280" cy="334" r="2.6"/></g>
+      <g fill="#f2c94c"><circle cx="12" cy="318" r="1"/><circle cx="28" cy="326" r="1"/><circle cx="8" cy="332" r="1"/><circle cx="308" cy="318" r="1"/><circle cx="292" cy="326" r="1"/><circle cx="312" cy="332" r="1"/></g>
+      <rect y="298" width="320" height="42" fill="url(#hfade)"/>
+    </svg>
+
+    <a class="down" href="#dates"><span class="script">Scroll down</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+  </header>
+
+  <!-- PAGE 3 : scratch the dates -->
+  <section class="dates" id="dates">
+    <p class="scratchhint reveal">✦ Scratch to reveal the dates ✦</p>
+
+    <div class="event reveal">
+      <p class="elabel">Engagement</p>
+      <div class="scratch"><span class="sdate">17 February 2027</span><canvas tabindex="0" aria-label="Scratch to reveal the engagement date"></canvas></div>
+      <p class="eday">Wednesday, 6:35 pm onwards</p>
+      <p class="evenue">A.V.M. Kamalavel Mahal</p>
+      <a class="addcal" href="#" data-ev="eng">Add to calendar</a>
+    </div>
+
+    <div class="ediv"></div>
+
+    <div class="event reveal">
+      <p class="elabel">Wedding</p>
+      <div class="scratch"><span class="sdate">18 February 2027</span><canvas tabindex="0" aria-label="Scratch to reveal the wedding date"></canvas></div>
+      <p class="eday">Thursday, 10:45 am – 11:45 am</p>
+      <p class="evenue">A.V.M. Kamalavel Mahal</p>
+      <a class="addcal" href="#" data-ev="wed">Add to calendar</a>
+    </div>
+  </section>
+
+  <!-- PAGE 4 : the invitation -->
+  <section class="arch-wrap reveal">
+    <div class="arch">
+      <svg class="finial" viewBox="0 0 60 50" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <path d="M30 4C22 10 22 18 30 22C38 18 38 10 30 4Z" fill="currentColor" opacity=".35"/>
+        <path d="M30 22C20 24 14 32 20 40M30 22C40 24 46 32 40 40M30 26V46"/>
+        <path d="M14 34C8 30 6 24 10 20M46 34C52 30 54 24 50 20"/>
+        <circle cx="30" cy="8" r="2" fill="currentColor"/>
+      </svg>
+      <p class="uyir">உ</p>
+      <svg class="garland" viewBox="0 0 200 24" aria-hidden="true">
+        <use href="#flhalf"/><g transform="translate(200 0) scale(-1 1)"><use href="#flhalf"/></g>
+        <use href="#lotus" x="86" y="1" width="28" height="22" style="color:#e87b9a"/>
+      </svg>
+
+      <svg class="mono" viewBox="0 0 100 100" aria-label="A and S monogram">
+        <circle cx="50" cy="50" r="47" fill="none" stroke="#1f2a4a" stroke-width="1.6"/>
+        <circle cx="50" cy="50" r="42" fill="none" stroke="#1f2a4a" stroke-width=".8"/>
+        <text x="50" y="62" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="40" fill="#1f2a4a">AS</text>
+      </svg>
+
+      <p class="blessed">With the blessings of our elders,<br>you are invited to the wedding of</p>
+
+      <p class="pname">Dr. Akshaya Kamalashree</p>
+      <p class="deg">MBBS, M.D. (General Medicine)</p>
+      <p class="tiny">Daughter of</p>
+      <p class="parents">Dr. M. Ganesh Marimuthu<br>and Mrs. Anitha Ganesh</p>
+
+      <p class="with">with</p>
+
+      <p class="pname">Er. Sivan Sanjeev</p>
+      <p class="deg">B.E., M.Sc. (Engineering Business Management)</p>
+      <p class="tiny">Son of</p>
+      <p class="parents">Er. S. Srikanth and<br>Mrs. Uma Srikanth</p>
+
+      <p class="elders">Granddaughter of Mr. A.V.M.M.V. Muthurajan &amp; Mrs. M. Sivagama Sundari, Thoothukudi, and Mr. K. Pethuraj &amp; Mrs. P. Indirani, Kovilpatti.<br><br>Grandson of Mr. S.S.P.R. Sivan &amp; Mrs. S. Jeya Barathy, Thoothukudi, and Mr. S.S.S. Nathan &amp; Mrs. N. Anantha Nayaki, Tirunelveli.</p>
+
+      <p class="when-big">Thursday, 18 February 2027</p>
+      <p class="when-sm">between 10:45 am and 11:45 am</p>
+      <p class="venue-line">at A.V.M. Kamalavel Mahal, Thoothukudi</p>
+      <p class="venue-line" style="font-style:italic">Engagement: 17.02.2027, Wednesday, 6:35 pm onwards</p>
+    </div>
+  </section>
+
+  <!-- PAGE 5 : timeline + countdown -->
+  <section class="tl reveal" id="timeline">
+    <div class="tl-row">
+      <div class="tl-cell tl-art">
+        <svg viewBox="0 0 130 110" aria-hidden="true">
+          <use href="#pad" transform="translate(30 90) scale(1.05)"/>
+          <use href="#pad" transform="translate(100 90) scale(1.05)"/>
+          <use href="#bud" transform="translate(12 36) scale(.55)"/>
+          <use href="#bud" transform="translate(118 36) scale(.55)"/>
+          <use href="#biglotus" transform="translate(65 94) scale(.8)"/>
+          <ellipse cx="65" cy="52" rx="9" ry="5" fill="#f2c94c" opacity=".9"/>
+          <g fill="#e6a823"><circle cx="60" cy="51" r="1.2"/><circle cx="65" cy="49" r="1.2"/><circle cx="70" cy="51" r="1.2"/><circle cx="65" cy="54" r="1.2"/></g>
+        </svg>
+      </div>
+      <div class="tl-cell tl-text">
+        <p class="dow">Wed, 17 Feb</p>
+        <p class="tm"><span class="red">6:35 pm</span> onwards</p>
+        <p class="evn">Engagement</p>
+        <p class="evv">A.V.M. Kamalavel Mahal</p>
+        <a class="addcal" href="#" data-ev="eng">Add to calendar</a>
+      </div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-cell tl-text right">
+        <p class="dow">Thu, 18 Feb</p>
+        <p class="tm"><span class="red">10:45 am</span> onwards</p>
+        <p class="evn">Wedding</p>
+        <p class="evv">A.V.M. Kamalavel Mahal</p>
+        <a class="addcal" href="#" data-ev="wed">Add to calendar</a>
+      </div>
+      <div class="tl-cell tl-art">
+        <svg viewBox="0 0 160 120" aria-hidden="true">
+          <!-- kalash stacks -->
+          <g id="kstack">
+            <rect x="-9" y="-4" width="18" height="9" rx="2" fill="#a8261f"/><rect x="-8" y="-13" width="16" height="9" rx="2" fill="#e88b1e"/>
+            <rect x="-9" y="-22" width="18" height="9" rx="2" fill="#a8261f"/><rect x="-8" y="-31" width="16" height="9" rx="2" fill="#e88b1e"/>
+            <rect x="-9" y="-40" width="18" height="9" rx="2" fill="#a8261f"/>
+            <path d="M-3 -40Q0 -52 3 -40Z" fill="#3f8f45"/><circle cy="-47" r="3.4" fill="#e6c878"/>
+            <g fill="#e6c878"><circle cx="-5" cy="1" r="1"/><circle cx="5" cy="1" r="1"/><circle cx="-5" cy="-17" r="1"/><circle cx="5" cy="-17" r="1"/><circle cx="-5" cy="-35" r="1"/><circle cx="5" cy="-35" r="1"/></g>
+          </g>
+          <use href="#kstack" transform="translate(16 112)"/>
+          <use href="#kstack" transform="translate(144 112)"/>
+          <!-- banana leaves -->
+          <ellipse cx="30" cy="36" rx="4" ry="16" fill="#3f8f45" transform="rotate(-50 30 36)"/><ellipse cx="22" cy="42" rx="4" ry="15" fill="#2f7a3a" transform="rotate(-75 22 42)"/>
+          <ellipse cx="130" cy="36" rx="4" ry="16" fill="#3f8f45" transform="rotate(50 130 36)"/><ellipse cx="138" cy="42" rx="4" ry="15" fill="#2f7a3a" transform="rotate(75 138 42)"/>
+          <!-- pillars -->
+          <rect x="34" y="40" width="7" height="64" fill="#d9a441"/><rect x="119" y="40" width="7" height="64" fill="#d9a441"/>
+          <rect x="52" y="44" width="5" height="52" fill="#c4872a"/><rect x="103" y="44" width="5" height="52" fill="#c4872a"/>
+          <g stroke="#e8761a" stroke-width="4" stroke-dasharray="3 2.2"><line x1="37.5" y1="42" x2="37.5" y2="104"/><line x1="122.5" y1="42" x2="122.5" y2="104"/></g>
+          <!-- roof -->
+          <path d="M50 14H110L124 30H36Z" fill="#c93a2c"/>
+          <path d="M30 30H130L138 46H22Z" fill="#a8261f"/>
+          <path d="M36 30H124M30 36H130" stroke="#e6c878" stroke-width="1.2"/>
+          <circle cx="80" cy="10" r="3" fill="#e6c878"/>
+          <g fill="#e6c878"><circle cx="30" cy="48" r="1.5"/><circle cx="40" cy="48" r="1.5"/><circle cx="50" cy="48" r="1.5"/><circle cx="60" cy="48" r="1.5"/><circle cx="70" cy="48" r="1.5"/><circle cx="80" cy="48" r="1.5"/><circle cx="90" cy="48" r="1.5"/><circle cx="100" cy="48" r="1.5"/><circle cx="110" cy="48" r="1.5"/><circle cx="120" cy="48" r="1.5"/><circle cx="130" cy="48" r="1.5"/></g>
+          <path d="M38 48Q60 64 80 50Q100 64 122 48" stroke="#f08a1c" stroke-width="3.4" fill="none" stroke-dasharray="3 2"/>
+          <!-- platform + fire -->
+          <rect x="44" y="98" width="72" height="8" fill="#a8261f"/><rect x="40" y="104" width="80" height="8" fill="#c93a2c"/>
+          <rect x="68" y="90" width="24" height="9" fill="#d9a441"/>
+          <path d="M80 62C70 76 72 86 80 90C88 86 90 76 80 62Z" fill="#f08a1c"/><path d="M80 72C75 80 76 86 80 89C84 86 85 80 80 72Z" fill="#ffd54a"/>
+          <g><ellipse cx="56" cy="92" rx="6" ry="5" fill="#d9a441"/><rect x="52" y="86" width="8" height="4" fill="#a8261f"/><circle cx="56" cy="83" r="3" fill="#3f8f45"/></g>
+          <g><ellipse cx="104" cy="92" rx="6" ry="5" fill="#d9a441"/><rect x="100" y="86" width="8" height="4" fill="#a8261f"/><circle cx="104" cy="83" r="3" fill="#3f8f45"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="begins reveal">
+    <p class="script">The celebration begins</p>
+    <svg class="flourish" style="width:170px" viewBox="0 0 200 24" aria-hidden="true">
+      <use href="#flhalf"/><g transform="translate(200 0) scale(-1 1)"><use href="#flhalf"/></g>
+      <use href="#lotus" x="86" y="1" width="28" height="22" style="color:#e87b9a"/>
+    </svg>
+    <div class="cd2" aria-live="off">
+      <div class="u"><b id="cd">0</b><span>Days</span></div><i>:</i>
+      <div class="u"><b id="ch">0</b><span>Hours</span></div><i>:</i>
+      <div class="u"><b id="cm">0</b><span>Minutes</span></div><i>:</i>
+      <div class="u"><b id="cs">0</b><span>Seconds</span></div>
+    </div>
+    <p class="until">until the Engagement, on Wednesday, 17 February</p>
+  </section>
+
+  <!-- venue -->
+  <section class="more reveal" id="venue">
+    <p class="eyebrow">The Venue</p>
+    <p class="vname">A.V.M. Kamalavel Mahal</p>
+    <p>Thoothukudi, Tamil Nadu</p>
+    <svg class="orn" viewBox="0 0 150 20"><use href="#orn"/></svg>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=A.V.M.+Kamalavel+Mahal+Thoothukudi">Open in Maps</a>
+    <p class="blessing">Your presence and blessings will make our celebration complete.</p>
+  </section>
+
+  <footer>
+    <div class="script">Akshaya &amp; Sanjeev</div>
+    <p>With love and blessings from their families</p>
+    <p style="margin-top:14px;letter-spacing:.25em;font-size:13px;text-transform:uppercase;color:var(--gold2)">18 · 02 · 2027 · Thoothukudi</p>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg', body=document.body, gate=document.getElementById('gate');
+  function fill(id,items,fn){var g=document.getElementById(id),h='';items.forEach(function(a){h+=fn(a)});g.innerHTML=h;}
+  function useAt(ref,x,y,s){return '<use href="#'+ref+'" transform="translate('+x+' '+y+') scale('+s+')"/>';}
+
+  /* gate pond */
+  fill('pads',[[28,214,.6],[100,208,.55],[222,208,.55],[292,214,.6],[66,236,.8],[255,236,.8],[18,262,.9],[304,262,.9],[200,262,.6],[120,262,.6],[92,330,1.5],[228,330,1.5],[44,372,1],[276,372,1],[160,418,1.6],[28,420,.9],[300,420,.9],[96,460,1.3],[236,460,1.3],[22,490,.8],[300,498,.8],[160,486,.7]],function(a){return useAt('pad',a[0],a[1],a[2]);});
+  fill('buds',[[40,232,.9],[88,212,.8],[240,212,.8],[284,230,.9],[48,296,1.1],[112,300,.9],[208,300,.9],[274,296,1.1],[10,350,.9],[312,352,.9],[102,396,1],[218,396,1],[40,440,1.1],[282,440,1.1],[130,500,.8],[190,500,.8]],function(a){return useAt('bud',a[0],a[1],a[2]);});
+  (function(){var h='',cols=['#f0a8bc','#fffaf0','#f6d24a','#e87b9a'];for(var i=0;i<46;i++){var x=(i*7.1+((i*37)%11))%320,y=176+((i*13)%9);h+='<circle cx="'+x.toFixed(1)+'" cy="'+y+'" r="'+(1.1+(i%3)*.4)+'" fill="'+cols[i%4]+'"/>';}document.getElementById('bank').innerHTML=h;})();
+
+  /* hero pond */
+  fill('hpads',[[20,132,.7],[58,128,.8],[96,134,.7],[136,126,.7],[176,134,.7],[218,128,.8],[258,134,.75],[300,128,.8],[34,162,.9],[86,170,.9],[150,164,1],[210,172,.9],[268,166,.9],[18,205,.9],[60,214,.85],[256,212,.9],[300,206,.8],[22,252,.9],[70,258,.9],[246,258,.9],[296,250,.9],[110,200,.8],[205,205,.8]],function(a){return useAt('pad',a[0],a[1],a[2]);});
+  fill('hlotus',[[30,152,.2],[104,152,.18],[190,150,.2],[240,152,.2],[300,162,.22],[64,192,.2],[160,190,.22],[236,198,.2],[20,230,.2],[86,228,.2],[270,234,.22],[40,278,.2],[286,284,.2]],function(a){
+    return '<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+a[0]+'" y2="'+(a[1]+16)+'" stroke="#4d8a45" stroke-width="1.2"/>'+useAt('biglotus',a[0],a[1],a[2]);});
+
+  /* opening */
+  function openGate(){
+    if(gate.classList.contains('open'))return;
+    gate.classList.add('open');
+    setTimeout(function(){body.classList.remove('sealed');window.scrollTo(0,0);},1800);
+  }
+  var btn=document.getElementById('openBtn');
+  btn.addEventListener('click',openGate);
+  btn.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openGate();}});
+  document.getElementById('skip').addEventListener('click',function(){gate.style.display='none';body.classList.remove('sealed');});
+
+  /* reveal on scroll */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+  /* scratch cards */
+  document.querySelectorAll('.scratch').forEach(function(card){
+    var c=card.querySelector('canvas'),ctx=c.getContext('2d'),dpr=window.devicePixelRatio||1,drawing=false,lx=0,ly=0,lastCheck=0,W=0,H=0;
+    function paint(){
+      var r=card.getBoundingClientRect();W=r.width;H=r.height;
+      c.width=W*dpr;c.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.globalCompositeOperation='source-over';
+      var g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,'#eadfc6');g.addColorStop(.5,'#d9c8a4');g.addColorStop(1,'#e7dabb');
+      ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+      ctx.fillStyle='rgba(138,109,43,.22)';
+      for(var i=0;i<46;i++){ctx.beginPath();ctx.arc(Math.random()*W,Math.random()*H,Math.random()*1.6+.4,0,6.3);ctx.fill();}
+      ctx.fillStyle='rgba(110,86,36,.7)';ctx.font='italic 20px "Cormorant Garamond",serif';ctx.textAlign='center';ctx.textBaseline='middle';
+      ctx.fillText('✦  scratch here  ✦',W/2,H/2);
+    }
+    function pos(e){var r=c.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];}
+    function scratch(x,y){
+      ctx.globalCompositeOperation='destination-out';ctx.lineCap='round';ctx.lineJoin='round';ctx.lineWidth=40;
+      ctx.beginPath();ctx.moveTo(lx,ly);ctx.lineTo(x,y);ctx.stroke();lx=x;ly=y;
+    }
+    function check(){
+      var d=ctx.getImageData(0,0,c.width,c.height).data,n=0,t=0,step=Math.max(4,Math.floor(c.width/60))*4;
+      for(var i=3;i<d.length;i+=step){t++;if(d[i]<40)n++;}
+      if(n/t>.45)card.classList.add('done');
+    }
+    c.addEventListener('pointerdown',function(e){drawing=true;c.setPointerCapture(e.pointerId);var p=pos(e);lx=p[0];ly=p[1];scratch(p[0]+.1,p[1]);c.style.cursor='grabbing';});
+    c.addEventListener('pointermove',function(e){if(!drawing)return;var p=pos(e);scratch(p[0],p[1]);var now=Date.now();if(now-lastCheck>350){lastCheck=now;check();}});
+    function end(){if(drawing){drawing=false;c.style.cursor='grab';check();}}
+    c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);
+    c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();card.classList.add('done');}});
+    paint();
+    var rw=window.innerWidth;
+    window.addEventListener('resize',function(){if(!card.classList.contains('done')&&window.innerWidth!==rw){rw=window.innerWidth;paint();}});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(!card.classList.contains('done'))paint();});
+  });
+
+  /* countdown to the engagement: 17 Feb 2027, 6:35 pm IST */
+  var target=new Date('2027-02-17T18:35:00+05:30').getTime();
+  function tick(){
+    var s=Math.floor(Math.max(0,target-Date.now())/1000);
+    document.getElementById('cd').textContent=Math.floor(s/86400);
+    document.getElementById('ch').textContent=Math.floor(s%86400/3600);
+    document.getElementById('cm').textContent=Math.floor(s%3600/60);
+    document.getElementById('cs').textContent=s%60;
+  }
+  tick();setInterval(tick,1000);
+
+  /* add to calendar (one .ics per event) */
+  var EV={
+    eng:{t:'Akshaya & Sanjeev - Engagement',s:'20270217T130500Z',e:'20270217T163500Z',f:'engagement'},
+    wed:{t:'Akshaya & Sanjeev - Wedding',s:'20270218T051500Z',e:'20270218T061500Z',f:'wedding'}
+  };
+  document.querySelectorAll('.addcal').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();var v=EV[a.dataset.ev];
+      var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Akshaya and Sanjeev//EN','BEGIN:VEVENT','UID:'+v.s+'@akshaya-sanjeev','DTSTAMP:20261214T000000Z','DTSTART:'+v.s,'DTEND:'+v.e,'SUMMARY:'+v.t,'LOCATION:A.V.M. Kamalavel Mahal\\, Thoothukudi','END:VEVENT','END:VCALENDAR'].join('\r\n');
+      var l=document.createElement('a');l.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+      l.download='akshaya-sanjeev-'+v.f+'.ics';document.body.appendChild(l);l.click();l.remove();
+    });
+  });
+})();
+</script>
+</body>
+</html>
